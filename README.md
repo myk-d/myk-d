@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Mykola%20Dzoban&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Front-End%20Developer%20%E2%80%A2%20Lviv%2C%20Ukraine&descAlignY=58&descSize=17" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Mykola%20Dzoban&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Front-End%20Developer%20%E2%80%A2%20Ukraine&descAlignY=58&descSize=17" alt="banner" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mykola-d-9007a0261/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:contact@dzoban.dev"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.credly.com/users/mykola-dzoban/badges"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Open%20to%20work-Frontend%20Developer-22c55e?style=for-the-badge" />
 </p>
